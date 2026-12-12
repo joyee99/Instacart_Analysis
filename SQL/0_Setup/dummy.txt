@@ -1,0 +1,1 @@
+Creating a empty doc to maintain the folder structure of project
