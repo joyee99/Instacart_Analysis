@@ -34,6 +34,7 @@ An end-to-end data analytics project built on the public **Instacart Market Bask
 
 | Folder | What's inside |
 |---|---|
+| [`1_Data_Import`](2_SQL/0_Setup/1_SQL_Data_Import.ipynb) | Data import python scripts |
 | [`1_Data_Quality_Check`](1_Data_Quality_Check) | Integrity checks and cleanup scripts |
 | [`2_Data_Model`](2_Data_Model) | Table design and relationships |
 | [`3_Analysis`](3_Analysis) | Business queries across the six analysis categories |
