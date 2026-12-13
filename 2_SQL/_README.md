@@ -153,13 +153,3 @@ SQL Server Express has tight memory limits, so the heavy queries were tuned:
 3. Run `0_Setup/2_data_cleaning_script.sql`, then `0_Setup/3_data_modellig_schema.sql`.
 4. Run the scripts in `1_Analysis/` in any order. Run **section 3 ("mostly bought together")** of `2_Product_and_basket_analysis.sql` before creating the views, because it builds `filtered_products`.
 5. Run `2_SQL_Views/Views.sql` to create the reporting views, then connect Power BI to them.
-
----
-
-## Suggested Reading Order for Reviewers
-
-1. **`0_Setup/4_ERD_Diagram.png`** to see the data model.
-2. **`0_Setup/2_data_cleaning_script.sql`** to see how data quality was handled (the orphaned-orders section is the highlight).
-3. **`1_Analysis/2_Product_and_basket_analysis.sql`** for the most advanced SQL (ranking, self-join, staging tables).
-4. **`1_Analysis/6_churn_prediction_analysis.sql`** for the business-facing segmentation logic.
-5. **`2_SQL_Views/Views.sql`** to see how analysis is turned into a BI-ready layer.
