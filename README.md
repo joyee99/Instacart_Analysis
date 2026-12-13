@@ -36,7 +36,7 @@ An end-to-end data analytics project built on the public **Instacart Market Bask
 |---|---|
 | [`1_Data_Import`](2_SQL/0_Setup/1_SQL_Data_Import.ipynb) | Data import python scripts |
 | [`2_Data_Quality_Check`](2_SQL/0_Setup/2_data_cleaning_script.sql) | Integrity checks and cleanup scripts |
-| [`3_Data_Model`](2_SQL/0_Setup/3_data_modelling_schema.sql) | Table design and relationships |
+| [`3_Data_Model`](2_SQL/0_Setup/3_data_modellig_schema.sql) | Table design and relationships |
 | [`4_Analysis`](2_SQL/1_Analysis) | Business queries across the six analysis categories |
 | [`5_SQL_Views`](2_SQL/2_SQL_Views) | Views that feed the dashboard |
 | [`6_PowerBi`](5_PowerBi) | `Dashboard.pbix`, the Power BI report |
