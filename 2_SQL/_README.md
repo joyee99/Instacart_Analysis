@@ -40,7 +40,7 @@ If you only have two minutes, read the [Folder Map](#folder-map) and the [Sugges
 │   └── 7_indexes.sql
 ├── 2_SQL_Views/              Reporting layer consumed by Power BI
 │   └── Views.sql
-└── dummy.txt                 Empty placeholder file, can be ignored
+└── _README.md                 Information about the 2_SQL folder and its contents.
 ```
 
 The numeric prefixes show the order in which the project was built and the order in which the scripts should be run.
