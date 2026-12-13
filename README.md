@@ -35,12 +35,14 @@ An end-to-end data analytics project built on the public **Instacart Market Bask
 | Folder | What's inside |
 |---|---|
 | [`1_Data_Import`](2_SQL/0_Setup/1_SQL_Data_Import.ipynb) | Data import python scripts |
-| [`1_Data_Quality_Check`](1_Data_Quality_Check) | Integrity checks and cleanup scripts |
-| [`2_Data_Model`](2_Data_Model) | Table design and relationships |
-| [`3_Analysis`](3_Analysis) | Business queries across the six analysis categories |
-| [`4_DataModel_and_Reports/1_Data_Modelling`](4_DataModel_and_Reports/1_Data_Modelling) | Data model used for reporting |
-| [`5_PowerBi`](5_PowerBi) | `Dashboard.pbix`, the Power BI report |
-| [`6_SQL_Views`](6_SQL_Views) | Views that feed the dashboard |
+| [`2_Data_Quality_Check`](2_SQL/0_Setup/2_data_cleaning_script.sql) | Integrity checks and cleanup scripts |
+| [`3_Data_Model`](2_SQL/0_Setup/3_data_Modelling_schema.sql) | Table design and relationships |
+| [`4_Analysis`](2_SQL/1_Analysis) | Business queries across the six analysis categories |
+| [`5_SQL_Views`](2_SQL/2_SQL_Views) | Views that feed the dashboard |
+| [`6_PowerBi`](5_PowerBi) | `Dashboard.pbix`, the Power BI report |
+| [`7_DataModel_and_Reports/1_Data_Modelling`](4_DataModel_and_Reports/1_Data_Modelling) | Data model used for reporting |
+
+
 
 ---
 
