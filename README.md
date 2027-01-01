@@ -34,13 +34,14 @@ An end-to-end data analytics project built on the public **Instacart Market Bask
 
 | Folder | What's inside |
 |---|---|
-| [`1_Data_Import`](2_SQL/0_Setup/1_SQL_Data_Import.ipynb) | Data import python scripts |
-| [`2_Data_Quality_Check`](2_SQL/0_Setup/2_data_cleaning_script.sql) | Integrity checks and cleanup scripts |
-| [`3_Data_Model`](2_SQL/0_Setup/3_Data_Modelling) | Table design and relationships |
-| [`4_Analysis`](2_SQL/1_Analysis) | Business queries across the six analysis categories |
-| [`5_SQL_Views`](2_SQL/2_SQL_Views) | Views that feed the dashboard |
-| [`6_PowerBi`](5_PowerBi) | `Dashboard.pbix`, the Power BI report |
-| [`7_DataModel_and_Reports/1_Data_Modelling`](4_DataModel_and_Reports/1_Data_Modelling) | Data model used for reporting |
+| [`1_Datasets_and_Business_Problems`](1_Dataset_and_Business_Problem) | Source link for dataset, Data Dictionary and Business Problems |
+| [`2_Data_Import`](2_SQL/0_Setup/1_SQL_Data_Import.ipynb) | Data import python scripts |
+| [`3_Data_Quality_Check`](2_SQL/0_Setup/2_data_cleaning_script.sql) | Integrity checks and cleanup scripts |
+| [`4_Data_Model`](2_SQL/0_Setup/3_Data_Modelling) | Table design and relationships |
+| [`5_Analysis`](2_SQL/1_Analysis) | Business queries across the six analysis categories |
+| [`6_SQL_Views`](2_SQL/2_SQL_Views) | Views that feed the dashboard |
+| [`7_PowerBi`](3_PowerBi) | `Dashboard.pbix`, the Power BI Dashboard, Data Model and Dax Measures |
+| [`8_Reports`](4_Reports) | Reporting Insights for SQL and Power Bi Analysis |
 
 
 
