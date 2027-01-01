@@ -20,10 +20,3 @@ This folder holds the written findings from both phases of the Instacart Market 
 - `days_since_prior_order` is capped at 30 days, so churn figures likely understate true churn.
 - The `order_dow` day mapping (Saturday = 0, Sunday = 1) is a community convention, not officially documented.
 
-See [`Data_Cleaning_and_Modelling.pdf`](2_SQL/0_Setup/3_Data_Modelling/2_Data_Cleaning_and_Modelling.pdf) for the full detail.
-
-## Related
-
-- Dashboard file and screenshots: [`../powerbi/`](../powerbi/)
-- SQL views and queries: [`../sql/`](../sql/)
-- Project overview: [`../README.md`](../README.md)
