@@ -6,8 +6,8 @@ This folder holds the written findings from both phases of the Instacart Market 
 
 | Report | Phase | What it covers |
 |---|---|---|
-| [`sql_insight_report.pdf`](sql_insight_report.pdf) | Phase 1: SQL | Findings from the 20 business queries across six categories: customer behavior, churn risk and retention, product and basket analysis, reorder behavior, department and aisle performance, and time trends. Every number traces back to a SQL query output. |
-| [`powerbi_insights.pdf`](powerbi_insights.pdf) | Phase 2: Power BI | Key findings from the 8-page dashboard, organized by page. Each finding pairs a takeaway with the figure from the visual that supports it, and the last section connects the dashboard results back to the SQL analysis. |
+| [`1_Instacart_SQL_Analysis_Report.pdf`](1_Instacart SQL Analysis Report.pdf) | Phase 1: SQL | Findings from the 20 business queries across six categories: customer behavior, churn risk and retention, product and basket analysis, reorder behavior, department and aisle performance, and time trends. Every number traces back to a SQL query output. |
+| [`2_Instacart Power_Bi_Insights.pdf`](2_Instacart Power Bi Insights.pdf) | Phase 2: Power BI | Key findings from the 8-page dashboard, organized by page. Each finding pairs a takeaway with the figure from the visual that supports it, and the last section connects the dashboard results back to the SQL analysis. |
 
 ## How to read them
 
