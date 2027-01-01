@@ -4,6 +4,8 @@
 
 This project uses the **Instacart Online Grocery Shopping Dataset (2017)**, a public, anonymized extract of real grocery orders placed through Instacart, a US grocery delivery service. It was released for the Kaggle "Instacart Market Basket Analysis" competition, where the original goal was to predict which previously purchased products a customer would reorder.
 
+Link for Raw Dataset: [Instacart_Dataset](https://www.kaggle.com/datasets/psparks/instacart-market-basket-analysis/data)
+
 It is a transactional dataset: each row records a product inside an order, and each order belongs to a customer with a known order history.
 
 | Item | Approximate size |
