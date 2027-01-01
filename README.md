@@ -95,7 +95,7 @@ Customers are grouped into tiers using quantile-based breakpoints on total order
 | 4 | 50–99 |
 | 5 | 100 |
 
-The rationale for each boundary is documented in [`3_Analysis`](3_Analysis).
+The rationale for each boundary is documented in [`1_Analysis`](2_SQL/1_Analysis).
 
 ---
 
